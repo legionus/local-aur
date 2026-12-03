@@ -1,7 +1,7 @@
 # Maintainer: Alexey Gladkov <gladkov.alexey@gmail.com>
 
 pkgname=make-initrd
-pkgver=2.61.0
+pkgver=2.62.0
 pkgrel=1
 pkgdesc="Uevent-driven initramfs infrastructure based around udev"
 arch=('any')
@@ -10,6 +10,7 @@ license=('GPL-3.0-or-later')
 depends=(
 	bzip2
 	cpio
+	crash
 	json-c
 	libshell
 	make
@@ -24,7 +25,7 @@ source=(
 	https://github.com/osboot/make-initrd/releases/download/$pkgver/make-initrd-$pkgver.tar.xz
 )
 sha256sums=(
-	'2da1217756ed78e2430dc4cd7266b9e2796924f9864a93bbaa7ef43c09408aa1'
+	'25f5d5e9e0ed037622c03dc82e9b9e167f16748403c0b0d93fe60666977ceeec'
 )
 backup=('etc/initrd.mk')
 
