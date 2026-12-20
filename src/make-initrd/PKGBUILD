@@ -1,7 +1,7 @@
 # Maintainer: Alexey Gladkov <gladkov.alexey@gmail.com>
 
 pkgname=make-initrd
-pkgver=2.62.0
+pkgver=2.63.0
 pkgrel=1
 pkgdesc="Uevent-driven initramfs infrastructure based around udev"
 arch=('any')
@@ -25,7 +25,7 @@ source=(
 	https://github.com/osboot/make-initrd/releases/download/$pkgver/make-initrd-$pkgver.tar.xz
 )
 sha256sums=(
-	'25f5d5e9e0ed037622c03dc82e9b9e167f16748403c0b0d93fe60666977ceeec'
+	'02367457e0ccdcac04dac927abf6574f89bac1dd3532a51717e01562e39a4a93'
 )
 backup=('etc/initrd.mk')
 

@@ -1,6 +1,6 @@
 pkgbase = make-initrd
 	pkgdesc = Uevent-driven initramfs infrastructure based around udev
-	pkgver = 2.61.0
+	pkgver = 2.63.0
 	pkgrel = 1
 	url = https://github.com/osboot/make-initrd
 	arch = any
@@ -8,6 +8,7 @@ pkgbase = make-initrd
 	makedepends = scdoc
 	depends = bzip2
 	depends = cpio
+	depends = crash
 	depends = json-c
 	depends = libshell
 	depends = make
@@ -15,7 +16,7 @@ pkgbase = make-initrd
 	depends = zlib
 	depends = zstd
 	backup = etc/initrd.mk
-	source = https://github.com/osboot/make-initrd/releases/download/2.61.0/make-initrd-2.61.0.tar.xz
-	sha256sums = 2da1217756ed78e2430dc4cd7266b9e2796924f9864a93bbaa7ef43c09408aa1
+	source = https://github.com/osboot/make-initrd/releases/download/2.63.0/make-initrd-2.63.0.tar.xz
+	sha256sums = 02367457e0ccdcac04dac927abf6574f89bac1dd3532a51717e01562e39a4a93
 
 pkgname = make-initrd
